@@ -1,0 +1,2 @@
+# Windows batch files break with Unix line endings: keep them CRLF on every checkout.
+*.bat text eol=crlf

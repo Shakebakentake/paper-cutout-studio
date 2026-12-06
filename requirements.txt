@@ -1,0 +1,5 @@
+pillow>=10.1
+numpy>=1.26
+resvg-py>=0.5
+edge-tts>=7.1
+streamlit>=1.50

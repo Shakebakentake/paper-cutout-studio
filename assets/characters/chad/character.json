@@ -1,0 +1,18 @@
+{
+  "name": "Chad Cache",
+  "pivot": [
+    300,
+    880
+  ],
+  "neck": [
+    302,
+    548
+  ],
+  "accent": "#7fe0c3",
+  "voices": {
+    "edge": "en-US-GuyNeural",
+    "sapi": "Microsoft David Desktop",
+    "openai": "onyx",
+    "elevenlabs": ""
+  }
+}
